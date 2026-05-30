@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+<meta charset='UTF-8'>
+<title>Dashboard de Qualidade SMT</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f6f9; }
+h1 { color: #333; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background-color: #0056b3; color: white; }
+.aprovado { color: #2e7d32; font-weight: bold; background-color: #e8f5e9; padding: 5px 10px; border-radius: 4px; }
+.reprovado { color: #c62828; font-weight: bold; background-color: #ffebee; padding: 5px 10px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>📋 Painel de Controle de Qualidade - Linha SMT</h1>
+<p>Relatório gerado automaticamente pelo sistema de Auditoria.</p>
+<table>
+<tr><th>ID da Placa</th><th>Tipo de Inspeção</th><th>Status do Teste</th></tr>
+<tr>
+  <td>PCB-XT901</td>
+  <td>Visual</td>
+  <td><span class='aprovado'>APROVADO</span></td>
+</tr>
+<tr>
+  <td>PCB-XT901</td>
+  <td>Funcional</td>
+  <td><span class='aprovado'>APROVADO</span></td>
+</tr>
+<tr>
+  <td>PCB-XT902</td>
+  <td>Visual</td>
+  <td><span class='reprovado'>REPROVADO</span></td>
+</tr>
+<tr>
+  <td>PCB-XT903</td>
+  <td>Funcional</td>
+  <td><span class='aprovado'>APROVADO</span></td>
+</tr>
+</table>
+</body>
+</html>
